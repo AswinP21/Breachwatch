@@ -1,0 +1,21 @@
+/* 
+  globals.css
+  -----------
+  Tailwind's three base layers must be imported here.
+  Tailwind reads this and injects all its utility classes.
+*/
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Custom scrollbar for the code textarea */
+textarea::-webkit-scrollbar {
+  width: 6px;
+}
+textarea::-webkit-scrollbar-track {
+  background: #1a1a2e;
+}
+textarea::-webkit-scrollbar-thumb {
+  background: #e94560;
+  border-radius: 3px;
+}
